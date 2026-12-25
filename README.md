@@ -25,12 +25,13 @@ This is my accessibility statement, kept in one place so my website and every re
 - Animation in the header, the favicon and the typing motto stops when the system asks for reduced motion.
 - Icon-only buttons carry a label for screen readers.
 - The command menu (Ctrl or Cmd with I) reaches every page from the keyboard. The All Pages page lists them all in plain text.
+- The goods lift and CNC simulations work from the keyboard, by touch and with a mouse. Every state is written in words as well as drawn, down to a list of each wire. A button that has to be held for three seconds has one beside it that holds it for you. Sound is off until you turn it on.
 - Images carry alt text. Code, commands and output are shown as text, never as screenshots.
 
 ### Known limitations
 
 > [!WARNING]
-> The charts, maps and 3D views on the lab and stats pages are visual by nature. Where a chart has a text summary the figures are in it, but not every chart has one yet. Where a page embeds content from another service, that content follows the service's own accessibility.
+> The maps on the stats pages and the 3D views on the project and stats pages are visual by nature. The circuit drawings scroll sideways on a phone. Most charts carry their figures in a table. A few do not have one yet. Where a page embeds content from another service, that content follows the service's own accessibility.
 
 ## My repositories
 
